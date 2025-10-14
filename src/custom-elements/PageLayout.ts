@@ -12,12 +12,12 @@ class PageLayout extends HTMLElement {
         :host {
           width: 100vw;
         }
-  
+
         header {
           background: #111;
           padding: 1rem 0;
         }
-  
+
         .navbar {
           width: 90%;
           max-width: 1100px;
@@ -26,30 +26,30 @@ class PageLayout extends HTMLElement {
           justify-content: space-between;
           align-items: center;
         }
-  
+
         .logo {
           color: #fff;
           font-size: 1.4rem;
           font-weight: bold;
         }
-  
+
         .nav-links {
           list-style: none;
           display: flex;
           gap: 1.5rem;
         }
-  
+
         .nav-links a {
           color: #fff;
           text-decoration: none;
           font-weight: 500;
           transition: color 0.3s;
         }
-  
+
         .nav-links a:hover {
           color: #00bfa6;
         }
-  
+
         footer {
           background: #111;
           color: #aaa;
@@ -63,10 +63,10 @@ class PageLayout extends HTMLElement {
           <nav class="navbar">
               <div class="logo">${this.studentName}</div>
               <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/#projects">Projects</a></li>
+                <li><a href="/skills">Skills</a></li>
+                <li><a href="/#contact">Contact</a></li>
               </ul>
           </nav>
       </header>
