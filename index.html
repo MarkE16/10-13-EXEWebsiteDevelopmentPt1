@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{Your Name} | Computer Science Student</title>
-    <link rel="stylesheet" href="src/styles/main.css" />
+    <title>Mark Evola | Computer Science Student</title>
+    <!-- CSS is imported in main.ts -->
     <script type="module" src="./src/main.ts"></script>
   </head>
   <body>
@@ -12,7 +12,7 @@
       <section class="hero">
         <div class="hero-content">
           <div class="hero-text">
-            <h1>Hello, I'm <span>Your Name</span></h1>
+            <h1>Hello, I'm <span>Mark Evola</span></h1>
             <p>
               A Computer Science student passionate about software development,
               open-source, and elegant design.
@@ -21,7 +21,10 @@
           </div>
           <div class="hero-image">
             <!-- Replace this with your own image -->
-            <img src="assets/me.jpg" alt="Photo of Your Name" />
+            <img
+              src="/10-13-EXEWebsiteDevelopmentPt1/me.jpg"
+              alt="Photo of Your Name"
+            />
           </div>
         </div>
       </section>
@@ -38,19 +41,12 @@
 
       <section id="projects" class="section">
         <h2>Projects</h2>
-        <div class="projects">
-          <div class="card">
-            <h3>...</h3>
-            <p>...</p>
-          </div>
-        </div>
+        <div class="projects"></div>
       </section>
 
       <section id="skills" class="section">
         <h2>Skills</h2>
-        <ul class="skills-list">
-          <li>...</li>
-        </ul>
+        <ul class="skills-list"></ul>
       </section>
 
       <section id="contact" class="section">
@@ -60,6 +56,10 @@
           reach out at
           <a href="mailto:youremail@example.com">youremail@example.com</a>.
         </p>
+      </section>
+
+      <section class="section">
+        <span id="visited-counter">0</span> people have visited this page.
       </section>
     </page-layout>
   </body>

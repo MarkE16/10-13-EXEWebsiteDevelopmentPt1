@@ -3,7 +3,7 @@ class PageLayout extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: "open" });
-    this.studentName = "Your Name";
+    this.studentName = "Mark Evola";
   }
 
   public async connectedCallback() {
@@ -63,10 +63,10 @@ class PageLayout extends HTMLElement {
           <nav class="navbar">
               <div class="logo">${this.studentName}</div>
               <ul class="nav-links">
-                <li><a href="/#about">About</a></li>
-                <li><a href="/#projects">Projects</a></li>
-                <li><a href="/skills">Skills</a></li>
-                <li><a href="/#contact">Contact</a></li>
+                <li><a href="/10-13-EXEWebsiteDevelopmentPt1/#about">About</a></li>
+                <li><a href="/10-13-EXEWebsiteDevelopmentPt1/#projects">Projects</a></li>
+                <li><a href="/10-13-EXEWebsiteDevelopmentPt1/#skills">Skills</a></li>
+                <li><a href="/10-13-EXEWebsiteDevelopmentPt1/#contact">Contact</a></li>
               </ul>
           </nav>
       </header>
